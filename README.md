@@ -3,7 +3,7 @@
 ##  Student Details
  
   * Teammate 1:- <br>
-      Name: Kurumeti Mitesh 
+      Name: Kurumeti Mitesh <br>
       SRN: PES2UG24AM080
   * Teammate 2:- <br>
     Name: Mohammed Tahir Siddique <br>
